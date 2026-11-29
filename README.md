@@ -31,6 +31,7 @@ Then visit `http://localhost:8080`.
 | `offerings/index.html` | Architecture / AI / Advisory (`/offerings/`) |
 | `coaching/index.html` | Career coaching (`/coaching/`) |
 | `author/index.html` | MbDD book presence (`/author/`) |
+| `assets/covers/` | MbDD and companion field guide covers (WebP) |
 | `about/index.html` | About (`/about/`) |
 | `writing/index.html` | Writing stub (`/writing/`) |
 | `contact/index.html` | Contact (`/contact/`, Linktree + LinkedIn) |

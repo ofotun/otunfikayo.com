@@ -1,12 +1,12 @@
 /**
- * Career Coaching — config and payment CTA behaviour.
+ * Career Coaching: config and payment CTA behaviour.
  *
  * Edit the constants below when ready:
- *   COACHING_PRICE  — display price (single fee)
- *   PAYMENT_URL     — payment provider checkout URL (empty = placeholder)
- *   INTEREST_URL    — where "Register interest" goes while payments are closed
- *   SHOW_TESTIMONIALS — toggle visibility of the testimonials section
- *   SHOW_REFUND_FAQ   — toggle visibility of the refund FAQ
+ *   COACHING_PRICE     display price (single fee)
+ *   PAYMENT_URL        payment provider checkout URL (empty = placeholder)
+ *   INTEREST_URL       where "Register interest" goes while payments are closed
+ *   SHOW_TESTIMONIALS  toggle visibility of the testimonials section
+ *   SHOW_REFUND_FAQ    toggle visibility of the refund FAQ
  */
 (function () {
   "use strict";

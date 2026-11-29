@@ -53,7 +53,7 @@ SKIP_SUBSTRINGS_IN_CHECK = (
 def normalize(text: str) -> str:
     text = text.replace("\u2019", "'").replace("\u2018", "'")
     text = text.replace("\u201c", '"').replace("\u201d", '"')
-    text = text.replace("\u2014", "—").replace("&amp;", "&")
+    text = text.replace("\u2014", "-").replace("&amp;", "&")
     text = re.sub(r"\*+", "", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
@@ -156,7 +156,7 @@ def parse_export(path: Path) -> list[tuple[str, str]]:
             continue
         entries.append((oid, normalize(rest)))
 
-    # Card 4/5 from NEW blocks — already in HTML by ID; add manual strings
+    # Card 4/5 from NEW blocks: already in HTML by ID; add manual strings
     entries.extend(
         [
             (
