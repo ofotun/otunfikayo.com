@@ -654,6 +654,61 @@ h3 {
   border-top: 1px solid var(--accent);
 }
 
+.edition-meta {
+  margin: 1rem 0 0;
+  max-width: 36rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.edition-meta p {
+  margin: 0 0 0.65rem;
+}
+
+.edition-meta p:last-child {
+  margin-bottom: 0;
+}
+
+.format-list {
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+  max-width: 40rem;
+}
+
+.format-list li {
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.format-list li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.format-list strong {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 0.2rem;
+}
+
+.book-teaser .edition-meta {
+  margin-top: 0.15rem;
+}
+
+.book-teaser .format-list {
+  margin-top: 0.35rem;
+}
+
+.book-teaser .format-list li {
+  padding: 0.45rem 0;
+  font-size: 0.9rem;
+}
+
 /* --- About intro + portrait --- */
 
 .about-intro {
