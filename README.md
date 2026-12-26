@@ -53,8 +53,8 @@ No build step required.
 
 Private download labels are set in `js/site-config.js`:
 
-- `MBDD_BOOK_PREVIEW_LABEL` (currently `MbDD Book Preview v1.2`)
-- `MBDD_STARTER_BUNDLE_LABEL` (currently `MbDD Starter Download Bundle v1.5`)
+- `MBDD_BOOK_PREVIEW_LABEL` (currently `MbDD Book Preview v1.3`)
+- `MBDD_STARTER_BUNDLE_LABEL` (currently `MbDD Starter Download Bundle v1.6`)
 
 Update those constants when TechAuthor ships new files, and keep the matching
 fallback text inside `[data-mbdd-book-preview-label]` and
