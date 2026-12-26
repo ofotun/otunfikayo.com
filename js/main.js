@@ -8,6 +8,13 @@
     });
   }
 
+  var starterLabel = window.MBDD_STARTER_BUNDLE_LABEL;
+  if (starterLabel) {
+    document.querySelectorAll("[data-mbdd-starter-bundle-label]").forEach(function (el) {
+      el.textContent = starterLabel;
+    });
+  }
+
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".nav-toggle");
   var navList = document.querySelector(".nav-list");

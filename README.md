@@ -49,12 +49,16 @@ No build step required.
 - Linktree: https://linktr.ee/ofotun
 - LinkedIn: https://linkedin.com/in/ofotun
 
-## MbDD Book Preview label
+## MbDD download labels
 
-The visible Book Preview name (currently `MbDD Book Preview v1.1`) is set in
-`js/site-config.js` as `MBDD_BOOK_PREVIEW_LABEL`. Update that constant when
-TechAuthor ships a new preview file, and keep the matching fallback text inside
-any `[data-mbdd-book-preview-label]` spans in the HTML.
+Private download labels are set in `js/site-config.js`:
+
+- `MBDD_BOOK_PREVIEW_LABEL` (currently `MbDD Book Preview v1.2`)
+- `MBDD_STARTER_BUNDLE_LABEL` (currently `MbDD Starter Download Bundle v1.5`)
+
+Update those constants when TechAuthor ships new files, and keep the matching
+fallback text inside `[data-mbdd-book-preview-label]` and
+`[data-mbdd-starter-bundle-label]` spans in the HTML.
 
 ## Temporary MbDD enquiry email
 
