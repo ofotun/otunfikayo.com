@@ -48,3 +48,26 @@ No build step required.
 
 - Linktree: https://linktr.ee/ofotun
 - LinkedIn: https://linkedin.com/in/ofotun
+
+## MbDD download labels
+
+Private download labels are set in `js/site-config.js`:
+
+- `MBDD_BOOK_PREVIEW_LABEL` (currently `MbDD Book Preview v1.3`)
+- `MBDD_STARTER_BUNDLE_LABEL` (currently `MbDD Starter Download Bundle v1.6`)
+
+Update those constants when TechAuthor ships new files, and keep the matching
+fallback text inside `[data-mbdd-book-preview-label]` and
+`[data-mbdd-starter-bundle-label]` spans in the HTML.
+
+## Contact emails
+
+- **MbDD** (book, consulting, workshops): `mbdd@bisonel.com`
+  - Set in `js/site-config.js` as `MBDD_ENQUIRY_EMAIL`
+  - Applied only to elements marked `[data-mbdd-enquiry-email]`
+  - Keep matching `mailto:` fallbacks in the HTML for no-JS readers
+- **General advisory, speaking, coaching, privacy and terms:** `hello@bisonel.com`
+  - Hard-coded in those pages; not driven by `MBDD_ENQUIRY_EMAIL`
+
+Changing `MBDD_ENQUIRY_EMAIL` must not alter unrelated `hello@bisonel.com`
+contacts.

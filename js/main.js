@@ -1,6 +1,32 @@
 (function () {
   "use strict";
 
+  var previewLabel = window.MBDD_BOOK_PREVIEW_LABEL;
+  if (previewLabel) {
+    document.querySelectorAll("[data-mbdd-book-preview-label]").forEach(function (el) {
+      el.textContent = previewLabel;
+    });
+  }
+
+  var starterLabel = window.MBDD_STARTER_BUNDLE_LABEL;
+  if (starterLabel) {
+    document.querySelectorAll("[data-mbdd-starter-bundle-label]").forEach(function (el) {
+      el.textContent = starterLabel;
+    });
+  }
+
+  var mbddEmail = window.MBDD_ENQUIRY_EMAIL;
+  if (mbddEmail) {
+    document.querySelectorAll("[data-mbdd-enquiry-email]").forEach(function (el) {
+      if (el.tagName === "A") {
+        el.setAttribute("href", "mailto:" + mbddEmail);
+      }
+      if ((el.textContent || "").indexOf("@") !== -1) {
+        el.textContent = mbddEmail;
+      }
+    });
+  }
+
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".nav-toggle");
   var navList = document.querySelector(".nav-list");
