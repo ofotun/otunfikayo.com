@@ -15,6 +15,18 @@
     });
   }
 
+  var mbddEmail = window.MBDD_ENQUIRY_EMAIL;
+  if (mbddEmail) {
+    document.querySelectorAll("[data-mbdd-enquiry-email]").forEach(function (el) {
+      if (el.tagName === "A") {
+        el.setAttribute("href", "mailto:" + mbddEmail);
+      }
+      if ((el.textContent || "").indexOf("@") !== -1) {
+        el.textContent = mbddEmail;
+      }
+    });
+  }
+
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".nav-toggle");
   var navList = document.querySelector(".nav-list");

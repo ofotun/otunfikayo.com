@@ -1,4 +1,8 @@
 /* Site copy constants.
-   Bump these labels when TechAuthor ships new private download files. */
+   Bump download labels when TechAuthor ships new private download files.
+   MBDD_ENQUIRY_EMAIL is only applied to [data-mbdd-enquiry-email] elements.
+   Unrelated contacts (coaching, privacy, terms, general advisory) stay on
+   hello@bisonel.com in their own HTML and are not driven by this value. */
 window.MBDD_BOOK_PREVIEW_LABEL = "MbDD Book Preview v1.2";
 window.MBDD_STARTER_BUNDLE_LABEL = "MbDD Starter Download Bundle v1.5";
+window.MBDD_ENQUIRY_EMAIL = "mbdd@bisonel.com";

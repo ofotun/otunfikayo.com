@@ -60,20 +60,14 @@ Update those constants when TechAuthor ships new files, and keep the matching
 fallback text inside `[data-mbdd-book-preview-label]` and
 `[data-mbdd-starter-bundle-label]` spans in the HTML.
 
-## Temporary MbDD enquiry email
+## Contact emails
 
-Until `mbdd@bisonel.com` can receive mail, every MbDD enquiry link on this site
-uses `hello@bisonel.com` (including MbDD consulting and workshops).
+- **MbDD** (book, consulting, workshops): `mbdd@bisonel.com`
+  - Set in `js/site-config.js` as `MBDD_ENQUIRY_EMAIL`
+  - Applied only to elements marked `[data-mbdd-enquiry-email]`
+  - Keep matching `mailto:` fallbacks in the HTML for no-JS readers
+- **General advisory, speaking, coaching, privacy and terms:** `hello@bisonel.com`
+  - Hard-coded in those pages; not driven by `MBDD_ENQUIRY_EMAIL`
 
-### Switch back to `mbdd@bisonel.com` later
-
-1. Confirm `mbdd@bisonel.com` receives and delivers mail.
-2. In `index.html`, `author/index.html`, `about/index.html`, and
-   `offerings/index.html`, replace MbDD enquiry `mailto:hello@bisonel.com` links
-   (and visible `hello@bisonel.com` labels next to those MbDD enquiry lines) with
-   `mbdd@bisonel.com`. Keep non-MbDD advisory and coaching links on
-   `hello@bisonel.com`.
-3. Optionally restore a separate MbDD enquiry CTA beside the general advisory
-   CTA on `/offerings/`.
-4. Commit, push, and deploy as usual.
-5. Remove or shorten this section once the switch is live.
+Changing `MBDD_ENQUIRY_EMAIL` must not alter unrelated `hello@bisonel.com`
+contacts.
