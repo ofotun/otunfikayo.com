@@ -48,3 +48,21 @@ No build step required.
 
 - Linktree: https://linktr.ee/ofotun
 - LinkedIn: https://linkedin.com/in/ofotun
+
+## Temporary MbDD enquiry email
+
+Until `mbdd@bisonel.com` can receive mail, every MbDD enquiry link on this site
+uses `hello@bisonel.com` (including MbDD consulting and workshops).
+
+### Switch back to `mbdd@bisonel.com` later
+
+1. Confirm `mbdd@bisonel.com` receives and delivers mail.
+2. In `index.html`, `author/index.html`, `about/index.html`, and
+   `offerings/index.html`, replace MbDD enquiry `mailto:hello@bisonel.com` links
+   (and visible `hello@bisonel.com` labels next to those MbDD enquiry lines) with
+   `mbdd@bisonel.com`. Keep non-MbDD advisory and coaching links on
+   `hello@bisonel.com`.
+3. Optionally restore a separate MbDD enquiry CTA beside the general advisory
+   CTA on `/offerings/`.
+4. Commit, push, and deploy as usual.
+5. Remove or shorten this section once the switch is live.
