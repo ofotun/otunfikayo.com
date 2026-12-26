@@ -49,6 +49,13 @@ No build step required.
 - Linktree: https://linktr.ee/ofotun
 - LinkedIn: https://linkedin.com/in/ofotun
 
+## MbDD Book Preview label
+
+The visible Book Preview name (currently `MbDD Book Preview v1.1`) is set in
+`js/site-config.js` as `MBDD_BOOK_PREVIEW_LABEL`. Update that constant when
+TechAuthor ships a new preview file, and keep the matching fallback text inside
+any `[data-mbdd-book-preview-label]` spans in the HTML.
+
 ## Temporary MbDD enquiry email
 
 Until `mbdd@bisonel.com` can receive mail, every MbDD enquiry link on this site

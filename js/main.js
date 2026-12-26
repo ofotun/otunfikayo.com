@@ -1,6 +1,13 @@
 (function () {
   "use strict";
 
+  var previewLabel = window.MBDD_BOOK_PREVIEW_LABEL;
+  if (previewLabel) {
+    document.querySelectorAll("[data-mbdd-book-preview-label]").forEach(function (el) {
+      el.textContent = previewLabel;
+    });
+  }
+
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".nav-toggle");
   var navList = document.querySelector(".nav-list");
