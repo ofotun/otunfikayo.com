@@ -10,6 +10,17 @@ python3 -m http.server 8080
 
 Then visit `http://localhost:8080`.
 
+## Tests
+
+Browser tests for the analytics and consent setup live in `tests/`. They
+intercept all Google requests, so no real analytics hits are sent.
+
+```bash
+npm install
+npx playwright install chromium
+npm test
+```
+
 ## GitHub Pages setup
 
 1. Repo **Settings → Pages**.
