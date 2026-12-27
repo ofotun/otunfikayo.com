@@ -71,6 +71,11 @@
 
   function openModal() {
     if (!modal) return;
+    if (window.OFAnalytics && typeof window.OFAnalytics.track === "function") {
+      window.OFAnalytics.track("coaching_booking_open", {
+        placement: "main",
+      });
+    }
     lastFocus = document.activeElement;
     setPaymentMode();
     modal.hidden = false;
@@ -114,6 +119,12 @@
     if (paymentContinue) {
       paymentContinue.addEventListener("click", function () {
         if (!PAYMENT_URL || paymentContinue.disabled) return;
+        if (window.OFAnalytics && typeof window.OFAnalytics.track === "function") {
+          window.OFAnalytics.track("coaching_payment_click", {
+            placement: "modal",
+            destination_path: PAYMENT_URL,
+          });
+        }
         window.open(PAYMENT_URL, "_blank", "noopener,noreferrer");
       });
     }
