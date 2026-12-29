@@ -71,6 +71,18 @@ Update those constants when TechAuthor ships new files, and keep the matching
 fallback text inside `[data-mbdd-book-preview-label]` and
 `[data-mbdd-starter-bundle-label]` spans in the HTML.
 
+## MbDD Order now link
+
+Store purchase links are not hard-coded in the HTML. Set them in one place:
+
+- `MBDD_ORDER_URL` in `js/site-config.js`
+
+Leave it as an empty string (`""`) while no store URL is ready. Every
+`[data-mbdd-order]` "Order now" control stays visible but disabled and does
+nothing. When you add a real URL (for example an Amazon or publisher store
+page), those controls become active links that open the store in a new tab.
+Do not invent placeholder store URLs.
+
 ## Contact emails
 
 - **MbDD** (book, consulting, workshops): `mbdd@bisonel.com`

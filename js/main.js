@@ -27,6 +27,38 @@
     });
   }
 
+  var orderUrl = (window.MBDD_ORDER_URL || "").trim();
+  document.querySelectorAll("[data-mbdd-order]").forEach(function (el) {
+    if (!orderUrl) {
+      if (el.tagName === "A") {
+        el.removeAttribute("href");
+        el.setAttribute("aria-disabled", "true");
+        el.setAttribute("tabindex", "-1");
+        el.addEventListener("click", function (event) {
+          event.preventDefault();
+        });
+      } else if (el.tagName === "BUTTON") {
+        el.disabled = true;
+      }
+      el.classList.add("is-disabled");
+      return;
+    }
+
+    el.classList.remove("is-disabled");
+    if (el.tagName === "A") {
+      el.setAttribute("href", orderUrl);
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+      el.removeAttribute("aria-disabled");
+      el.removeAttribute("tabindex");
+    } else if (el.tagName === "BUTTON") {
+      el.disabled = false;
+      el.addEventListener("click", function () {
+        window.open(orderUrl, "_blank", "noopener,noreferrer");
+      });
+    }
+  });
+
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".nav-toggle");
   var navList = document.querySelector(".nav-list");
